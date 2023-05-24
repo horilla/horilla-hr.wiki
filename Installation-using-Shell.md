@@ -1,7 +1,6 @@
 <h1>Installation using Shell</h1>
 <span style="font-weight: 400;">You can also run the Horilla application using shell script.</span>
 
-<iframe title="YouTube video player" src="https://www.youtube.com/embed/bJ6r6yyd4u8" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 <h2 id="windows"><b>Windows</b></h2>
 <span style="font-weight: 400;">For Windows: <a href="https://www.horilla.com/?sdm_process_download=1&amp;download_id=201" target="_blank" rel="noopener">Click Here To Download</a></span>
 <ul>
