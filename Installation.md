@@ -3,7 +3,6 @@
 
 <span style="font-weight: 400;">If you wish to enjoy its remarkable features and benefits, follow these simple steps to install the application on your preferred platform.</span>
 
-<iframe title="YouTube video player" src="https://www.youtube.com/embed/l_8h3BHSQ5g" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 <h2 id="windows">Windows</h2>
 <span style="font-weight: 400;">Django is a high-level Python web framework that enables rapid development of secure and scalable web applications. It is a popular choice among web developers due to its scalability, flexibility, and its ease of use. </span>
 
