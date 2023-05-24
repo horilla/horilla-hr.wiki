@@ -1,15 +1,15 @@
 # Table of Contents: 
-[Installation][installation]
-[Installation Using Shell][installation_using_shell]
-[Database Setup][database_setup]
-[Email Configuration][email_configuration] 
-[Recruitment][recruitment]
-[Onboarding][onboarding]
-[Employee][employee]
-[Attendance][attendance]
-[Leave][leave]
-[Performance Management System][performance_management_system]
-[Asset][asset]
+* [Installation][installation]
+* [Installation Using Shell][installation_using_shell]
+* [Database Setup][database_setup]
+* [Email Configuration][email_configuration] 
+* [Recruitment][recruitment]
+* [Onboarding][onboarding]
+* [Employee][employee]
+* [Attendance][attendance]
+* [Leave][leave]
+* [Performance Management System][performance_management_system]
+* [Asset][asset]
 
 
 [installation]: https://github.com/horilla-opensource/horilla/wiki/Installation
