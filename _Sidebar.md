@@ -9,3 +9,8 @@ Attendance
 Leave
 Performance Management System
 Asset
+
+# My menu
+* [Home][home]
+* [Technical documentation][techdocs]
+* [User manual][usermanual]
