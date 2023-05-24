@@ -1,7 +1,6 @@
 <h1>Database Setup</h1>
 <span style="font-weight: 400;">By default an SQLite database will be set up for the project, in case you wish to change the database of your choice, please use the below reference to do the same.</span>
 
-<iframe title="YouTube video player" src="https://www.youtube.com/embed/VA9S5bib4TU" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
 <h2 id="postgressql"><b>Postgresql</b></h2>
 <span style="font-weight: 400;">To set up a postgresql database for the project, first you have to install the PostgreSQL and its python package psycopg2 .</span>
 <ul>
